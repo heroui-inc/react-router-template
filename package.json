@@ -11,8 +11,8 @@
     "typecheck": "react-router typegen && tsc"
   },
   "dependencies": {
-    "@heroui/react": "3.2.8",
-    "@heroui/styles": "3.2.8",
+    "@heroui/react": "3.2.9",
+    "@heroui/styles": "3.2.9",
     "@react-router/serve": "8.5.2",
     "clsx": "2.1.1",
     "isbot": "5.2.3",
